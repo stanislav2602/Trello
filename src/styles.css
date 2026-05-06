@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #0079bf;
+    padding: 20px;
+}
+
+.board {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+}
+
+.column {
+    background-color: #ebecf0;
+    border-radius: 8px;
+    width: 272px;
+    min-width: 272px;
+    padding: 12px;
+}
+
+.column-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #172b4d;
+    padding: 4px 8px;
+    margin-bottom: 12px;
+}
+
+.card {
+    background-color: white;
+    border-radius: 6px;
+    padding: 8px 12px;
+    margin-bottom: 8px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+    cursor: grab;
+    position: relative;
+    word-wrap: break-word;
+}
+
+.card:active {
+    cursor: grabbing;
+}
+
+.card-text {
+    font-size: 14px;
+    line-height: 1.4;
+    color: #172b4d;
+    padding-right: 20px;
+}
+
+.delete-btn {
+    position: absolute;
+    top: 2px;
+    right: 4px;
+    display: none;
+    cursor: pointer;
+    font-size: 16px;
+    color: #6b778c;
+    padding: 0 4px;
+    border-radius: 3px;
+    line-height: 1;
+}
+
+.card:hover .delete-btn {
+    display: block;
+}
+
+.delete-btn:hover {
+    background-color: #ebecf0;
+    color: #172b4d;
+}
+
+.placeholder {
+    height: 40px;
+    background-color: #d3d9e0;
+    border-radius: 6px;
+    margin-bottom: 8px;
+}
+
+.add-card-btn {
+    width: 100%;
+    padding: 8px;
+    background: none;
+    border: none;
+    color: #5e6c84;
+    text-align: left;
+    cursor: pointer;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.add-card-btn:hover {
+    background-color: #d3d9e0;
+}
+
+.add-card-form {
+    background: white;
+    border-radius: 6px;
+    padding: 8px;
+    margin-bottom: 8px;
+}
+
+.add-card-input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #dfe1e6;
+    border-radius: 4px;
+    font-size: 14px;
+    margin-bottom: 8px;
+    outline: none;
+}
+
+.add-card-input:focus {
+    border-color: #0079bf;
+}
+
+.add-card-submit {
+    background-color: #0079bf;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.add-card-submit:hover {
+    background-color: #026aa7;
+}

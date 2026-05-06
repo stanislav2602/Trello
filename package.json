@@ -1,0 +1,20 @@
+{
+  "name": "Trello",
+  "version": "1.0.0",
+  "main": "index.js",
+  "repository": "https://github.com/stanislav2602/Trello.git",
+  "author": "stanislav2602 <stason4ik2602@gmail.com>",
+  "license": "MIT",
+  "scripts": {
+    "start": "webpack serve --mode development",
+    "build": "webpack --mode production"
+  },
+  "devDependencies": {
+    "css-loader": "^7.1.4",
+    "html-webpack-plugin": "^5.6.7",
+    "style-loader": "^4.0.0",
+    "webpack": "^5.106.2",
+    "webpack-cli": "^7.0.2",
+    "webpack-dev-server": "^5.2.3"
+  }
+}
